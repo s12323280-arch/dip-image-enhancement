@@ -1,0 +1,7 @@
+filter,D0,overshoot_pct,undershoot_min
+ideal,20,9.71,-5.29
+butterworth,20,3.36,-0.01
+gaussian,20,0.0,-0.0
+ideal,10,5.04,-13.18
+ideal,40,9.14,-2.93
+ideal,80,10.88,-1.65

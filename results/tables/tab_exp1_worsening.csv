@@ -1,0 +1,16 @@
+case,image,patch_std,PSNR,SSIM
+a) noise amplification (camera sky patch),clean,1.2605,inf,1.0
+a) noise amplification (camera sky patch),lowcon+noise s=5,4.8968,13.8931,0.5459
+a) noise amplification (camera sky patch),HE(lowcon+noise),22.5352,19.937,0.3375
+a) noise amplification (camera sky patch),stretch1-99(lowcon+noise),15.6213,22.3127,0.4175
+b) HE on clean image,astronaut,nan,26.3901,0.9651
+b) HE on clean image,camera,nan,22.0282,0.8615
+b) HE on clean image,cell,nan,8.9455,0.2869
+b) HE on clean image,chelsea,nan,15.1961,0.6799
+b) HE on clean image,coffee,nan,18.0728,0.9113
+b) HE on clean image,grass,nan,16.5499,0.78
+b) HE on clean image,gravel,nan,16.6903,0.7602
+b) HE on clean image,moon,nan,11.3258,0.2628
+b) HE on clean image,motorcycle_left,nan,19.6755,0.9413
+b) HE on clean image,page,nan,14.2112,0.8298
+b) HE on clean image,text,nan,13.166,0.4451

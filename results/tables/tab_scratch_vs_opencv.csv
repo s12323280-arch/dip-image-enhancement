@@ -1,0 +1,9 @@
+operation,border,max_abs_diff,ours_ms,opencv_ms
+Histogram equalisation,-,0.0,2.25459,0.185979
+Convolution 5x5 Gaussian,zero,0.0,9.911836,1.06562
+Convolution 5x5 Gaussian,replicate,0.0,11.80632,1.148885
+Convolution 5x5 Gaussian,reflect,0.0,11.042309,1.074685
+Convolution 5x5 Gaussian,symmetric,0.0,11.033324,1.107455
+Separable Gaussian 5x5,reflect,0.0,5.316427,0.524293
+Median 3x3,replicate,0.0,24.769767,0.191489
+Naive 4-loop conv (64x64 crop),reflect,0.0,22.680389,nan

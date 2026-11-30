@@ -1,0 +1,22 @@
+{
+  "name": "final_lowlight_pipeline",
+  "frozen_on": "development set only (Experiment 4)",
+  "order": "E-D",
+  "selection": "max mean SSIM on dev 'lowlight', tie -> PSNR",
+  "dev_scores": {
+    "PSNR": 19.529375821513042,
+    "SSIM": 0.7152331770226934,
+    "EPI": 0.735667416901143
+  },
+  "steps": [
+    {
+      "op": "enhance",
+      "method": "gamma_auto",
+      "target": 0.45
+    },
+    {
+      "op": "denoise",
+      "method": "auto"
+    }
+  ]
+}

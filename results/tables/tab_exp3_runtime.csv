@@ -1,0 +1,5 @@
+sigma,kernel,spatial_scratch_2D_ms,spatial_scratch_separable_ms,spatial_opencv_ms,freq_fft_padded_ms,freq_fft_unpadded_ms
+1,7,24.48,7.63,1.12,79.38,15.4
+2,13,71.32,11.74,0.99,79.68,16.1
+4,25,268.05,21.04,1.86,80.62,16.02
+8,49,978.72,38.32,4.65,78.94,15.59
