@@ -56,13 +56,17 @@ def op_illum(img, method="homomorphic", d0=10, gamma_l=0.6, gamma_h=1.4, **_):
     raise ValueError(method)
 
 
-def op_enhance(img, method="gamma_auto", gamma=None, low_pct=1.0, high_pct=99.0, target=0.45, **_):
+def op_enhance(img, method="gamma_auto", gamma=None, low_pct=1.0, high_pct=99.0, target=0.45, toe=0, **_):
+    """toe > 0 replaces the gamma curve below level `toe` by a straight line
+    (post-hoc fix for shadow speckles, see Experiment 5; default 0 = frozen behaviour)."""
     info = {}
     if method == "none":
         return img, info
     if method == "gamma_auto":
         g = intensity.auto_gamma(img, target)
         info["gamma"] = round(g, 3)
+        if toe:
+            return intensity.gamma_toe(img, g, int(toe)), info
         return intensity.gamma(img, g), info
     if method == "gamma":
         return intensity.gamma(img, gamma), info

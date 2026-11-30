@@ -1,0 +1,5 @@
+image,size,runtime_ms,mean_in,rms_contrast_in,entropy_in,noise_sigma_in,mean_out,rms_contrast_out,entropy_out,noise_sigma_out,decisions
+LIME_10,512x389,26.209,18.325,19.593,5.61,1.352,103.312,32.556,7.023,0.547,"[{""gamma"": 0.303}, {""noise_sigma"": 4.07, ""chosen"": ""gaussian"", ""k"": 3, ""impulse_fraction"": 0.0133}]"
+LIME_2,512x384,21.142,38.342,31.979,6.565,1.094,102.767,43.737,6.454,2.037,"[{""gamma"": 0.421}, {""noise_sigma"": 2.01, ""chosen"": ""none"", ""k"": 3, ""impulse_fraction"": 0.0042}]"
+LIME_3,500x375,17.814,44.294,23.253,6.445,1.393,110.455,28.701,6.386,1.951,"[{""gamma"": 0.456}, {""noise_sigma"": 1.91, ""chosen"": ""none"", ""k"": 3, ""impulse_fraction"": 0.0015}]"
+LIME_9,450x500,22.031,27.759,57.824,4.26,0.513,83.968,51.439,4.176,1.182,"[{""gamma"": 0.36}, {""noise_sigma"": 1.21, ""chosen"": ""none"", ""k"": 3, ""impulse_fraction"": 0.0002}]"

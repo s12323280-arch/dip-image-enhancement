@@ -36,6 +36,23 @@ def gamma(img, g, c=1.0):
     return np.clip(apply_lut(img, gamma_lut(g, c)), 0, L - 1)
 
 
+def gamma_toe_lut(g, r0=8):
+    """Gamma with a linear 'toe' below level r0 (like the sRGB curve).
+
+    For g < 1 the power law has infinite slope at r = 0, so the first few
+    quantisation levels 0,1,2,... are pulled apart (0 -> 0 but 1 -> ~47 for
+    g = 0.3), which shows up as black speckles / grain in crushed shadows.
+    Below r0 the curve is replaced by the straight chord from (0,0) to
+    (r0, T(r0)); the curve stays continuous and monotonic."""
+    lut = gamma_lut(g)
+    lut[:r0] = np.arange(r0) * lut[r0] / r0
+    return lut
+
+
+def gamma_toe(img, g, r0=8):
+    return np.clip(apply_lut(img, gamma_toe_lut(g, r0)), 0, L - 1)
+
+
 def auto_gamma(img, target_mean=0.5):
     """Choose gamma so the mean normalised intensity m maps to target_mean:
     m^g = target  ->  g = log(target)/log(m).  Clamped to [0.25, 2.5]."""
