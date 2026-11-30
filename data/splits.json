@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "dev_clean": [
+    "astronaut",
+    "camera",
+    "cell",
+    "chelsea",
+    "coffee",
+    "grass",
+    "gravel",
+    "moon",
+    "motorcycle_left",
+    "page",
+    "text"
+  ],
+  "test_clean": [
+    "brick",
+    "coins",
+    "hubble_deep_field",
+    "ihc",
+    "retina",
+    "rocket"
+  ],
+  "dev_real": [
+    "DICM_01",
+    "DICM_08",
+    "DICM_14",
+    "DICM_18",
+    "DICM_19",
+    "DICM_22",
+    "DICM_25",
+    "DICM_26",
+    "DICM_27",
+    "LIME_1",
+    "LIME_6",
+    "LIME_8"
+  ],
+  "test_real": [
+    "LIME_10",
+    "LIME_2",
+    "LIME_3",
+    "LIME_9"
+  ]
+}

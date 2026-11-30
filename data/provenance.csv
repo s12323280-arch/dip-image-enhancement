@@ -1,0 +1,34 @@
+id,category,source,description_licence,size_WxH,split
+astronaut,clean_reference,scikit-image sample data (skimage.data),"Astronaut Eileen Collins; NASA Great Images, no known copyright restrictions",512x512,dev
+brick,clean_reference,scikit-image sample data (skimage.data),"Brick wall; CC0Textures (Bricks25), CC0",512x512,test
+camera,clean_reference,scikit-image sample data (skimage.data),Cameraman; CC0 by photographer Lav Varshney,512x512,dev
+cell,clean_reference,scikit-image sample data (skimage.data),"Cell floating in saline, quantitative phase image (qpformat); skimage",427x512,dev
+chelsea,clean_reference,scikit-image sample data (skimage.data),Chelsea the cat; CC0 by photographer Stefan van der Walt,451x300,dev
+coffee,clean_reference,scikit-image sample data (skimage.data),Coffee cup; CC0 by photographer Rachel Michetti,512x341,dev
+coins,clean_reference,scikit-image sample data (skimage.data),Greek coins from Pompeii; Brooklyn Museum collection,384x303,test
+grass,clean_reference,scikit-image sample data (skimage.data),"Grass; DeviantArt (linolafett), CC0",512x512,dev
+gravel,clean_reference,scikit-image sample data (skimage.data),"Gravel; CC0Textures (Gravel04), CC0",512x512,dev
+hubble_deep_field,clean_reference,scikit-image sample data (skimage.data),"Hubble eXtreme Deep Field; NASA, public domain",512x446,test
+ihc,clean_reference,scikit-image sample data (skimage.data),"Immunohistochemistry staining; CMMI, no known copyright restrictions",512x512,test
+moon,clean_reference,scikit-image sample data (skimage.data),Surface of the moon; low-contrast test image (skimage),512x512,dev
+motorcycle_left,clean_reference,scikit-image sample data (skimage.data),"Motorcycle, left view of Middlebury 2014 stereo pair (skimage.data.stereo_motorcycle)",512x345,dev
+page,clean_reference,scikit-image sample data (skimage.data),Scanned printed page with uneven background illumination (skimage),384x191,dev
+retina,clean_reference,scikit-image sample data (skimage.data),"Fundus photograph of normal left eye; Wikimedia, CC0 (M. Haggstrom)",512x512,test
+rocket,clean_reference,scikit-image sample data (skimage.data),DSCOVR launch on Falcon 9; SpaceX photo released into the public domain,512x342,test
+text,clean_reference,scikit-image sample data (skimage.data),"Gray-level text/corner image; Wikipedia, public domain",448x172,dev
+DICM_01,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",384x512,dev
+DICM_08,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_14,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_18,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_19,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_22,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",384x512,dev
+DICM_25,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_26,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+DICM_27,real_low_light,DICM benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/DICM),"Real night/low-light photograph, no clean reference",512x384,dev
+LIME_1,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",512x484,dev
+LIME_10,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",512x389,test
+LIME_2,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",512x384,test
+LIME_3,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",500x375,test
+LIME_6,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",326x326,dev
+LIME_8,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",490x365,dev
+LIME_9,real_low_light,LIME benchmark via github.com/Li-Chongyi/Zero-DCE (test_data/LIME),"Real night/low-light photograph, no clean reference",450x500,test
