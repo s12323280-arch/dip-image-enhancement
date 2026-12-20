@@ -13,8 +13,11 @@ The project brief states: *"AI-assisted work must be disclosed."* This file is t
 **What was NOT done with AI:**
 - no pre-trained AI or deep-learning model is used anywhere in the image processing;
   every algorithm is a classical DIP technique from the course;
-- no result was typed in by hand: every number in the report is produced by the scripts
-  (`python scripts/run_all.py` regenerates all of them).
+- every number in the report is produced by the scripts
+  (`python scripts/run_all.py` regenerates all of them), except the C1/C2 percentages in
+  docs/VISUAL_CRITERIA.md, which were measured separately during the manual visual inspection
+  and are not produced by a committed script; the Pass/Partial/Fail verdicts there are manual
+  visual judgements.
 
 **Student responsibility.** The students have read, run and checked all code and
 results, and are responsible for them. They can reproduce, explain and modify
