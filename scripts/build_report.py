@@ -1,4 +1,4 @@
-"""Build report/Technical_Report.docx (and .pdf when LibreOffice is available)
+"""Build report/generated/Technical_Report.docx (and .pdf when LibreOffice is available)
 from the CSV tables and figures produced by the experiment scripts.
 Every number in the report is read from results/tables - nothing is typed by hand.
 """
@@ -18,7 +18,7 @@ from docx.shared import Cm, Pt, RGBColor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAB = os.path.join(ROOT, "results", "tables")
 FIG = os.path.join(ROOT, "results", "figures")
-OUT = os.path.join(ROOT, "report")
+OUT = os.path.join(ROOT, "report", "generated")  # never overwrite the hand-edited report/Technical_Report.docx
 
 
 def T(name):

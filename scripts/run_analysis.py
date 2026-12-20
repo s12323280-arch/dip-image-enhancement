@@ -11,12 +11,13 @@ Outputs:
   tab_scratch_vs_opencv.csv  max |difference| and runtime, ours vs OpenCV
   tab_adjacency.csv          component counts and isolated-impulse fractions
 """
+import os
 import time
 
 import cv2
 import numpy as np
 
-from common import (clean, degraded, real, save_fig, save_table, show, log, plt, splits)
+from common import (ROOT, clean, degraded, real, save_fig, save_table, show, log, plt, splits)
 from dip import histogram, spatial, frequency, adjacency, metrics, io_utils
 
 
@@ -174,7 +175,7 @@ def main():
          "scratch vs OpenCV max|diff|: " + ", ".join(f"{c['operation']}/{c['border']}={c['max_abs_diff']:.2e}"
                                                   for c in cmp),
          f"high-frequency energy fraction (D>64): {hf}"])
-    with open("/tmp/analysis_trace.txt", "w") as fh:
+    with open(os.path.join(ROOT, "results", "tables", "analysis_trace.txt"), "w") as fh:
         fh.write(repr(trace) + "\n" + repr(hf))
     print(trace, n4, n8, iso4, iso8, hf, sep="\n")
     for c in cmp:

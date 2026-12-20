@@ -1,7 +1,7 @@
-numpy>=1.24
-opencv-python>=4.8        # only for I/O, colour conversion and the comparison baselines
-matplotlib>=3.7
-scikit-image>=0.21        # sample images (dataset) + SSIM cross-check in tests
-gradio>=4.0               # interactive GUI (app/gui.py)
-python-docx>=1.1          # builds the report (scripts/build_report.py)
-pytest>=7                 # optional: python -m pytest tests/
+numpy==2.5.5
+opencv-python==5.1.0.95   # only for I/O, colour conversion and the comparison baselines
+matplotlib==3.11.2
+scikit-image==0.26.0      # sample images (dataset) + SSIM cross-check in tests
+gradio==6.32.0            # interactive GUI (app/gui.py)
+python-docx==1.2.0        # builds the report (scripts/build_report.py)
+pytest==9.2.0             # optional: python -m pytest tests/

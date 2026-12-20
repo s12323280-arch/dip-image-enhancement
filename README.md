@@ -10,7 +10,7 @@ frequency-domain filtering. No pre-trained or learned models.
 pip install -r requirements.txt
 python app/gui.py                         # interactive app -> http://127.0.0.1:7860
 python app/cli.py path/to/image.jpg       # command line, frozen final pipeline
-python scripts/run_all.py                 # reproduce EVERY result + the report (about 7 min)
+python scripts/run_all.py                 # reproduce EVERY result (about 17 min); add --build-report for the report
 python tests/test_scratch.py              # from-scratch vs OpenCV / scikit-image checks
 ```
 
@@ -31,8 +31,10 @@ scripts/
   run_analysis.py       histograms, intensity ranges, neighbourhoods, 4/8-adjacency, spectra,
                         from-scratch vs OpenCV verification
   exp1_..exp5_*.py      the five controlled experiments of the brief
-  build_report.py       generates report/Technical_Report.docx (+ PDF) from the results
-  run_all.py            runs everything in order
+  build_report.py       generates report/generated/Technical_Report.docx (+ PDF) from the results
+  run_all.py            runs everything in order; the report is NOT regenerated unless --build-report
+                        is given, and then goes to report/generated/ (the hand-edited
+                        report/Technical_Report.docx is never overwritten)
 tests/test_scratch.py   unit tests (bit-exact HE, convolution for all 4 border modes, median, SSIM ...)
 data/
   raw/{clean,real}      original source files (17 clean references, 16 real low-light photos)
