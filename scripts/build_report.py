@@ -396,7 +396,7 @@ P(f"Cut-off. Lowering D0 removes more noise and more detail: for every filter ty
   f"response is a sinc with negative lobes), Butterworth (n = 2) by {fl(ring[('butterworth', '20')]['overshoot_pct'], 1)} % "
   f"and the Gaussian by 0 %, because a Gaussian transforms to a Gaussian, which has no negative lobes. "
   f"This is why the ideal filter scores lowest at every D0. Equivalence. A spatial Gaussian of sigma = 2 and a GLPF with "
-  f"D0 = N/(2πσ) = 40.7 differ by less than 1e-8 grey levels when both use zero borders. The small PSNR gap in "
+  f"D0 = N/(2πσ) = 40.7 differ by less than 0.0001 grey levels (logged as 0.0000) when both use zero borders. The small PSNR gap in "
   f"Table 7 ({fl(g3('gaussian', 'sigma=1')['PSNR'])} vs {fl(g3('gaussian', 'D0=80')['PSNR'])} dB for sigma = 1 vs D0 = 80) is therefore entirely due to boundary handling. Without zero padding, wrap-around "
   f"contaminates the top rows with the bottom of the image (mean error 40 grey levels at D0 = 10). "
   f"Processing time (512x512): the FFT route costs about {fl(rt['2']['freq_fft_padded_ms'], 0)} ms padded "
