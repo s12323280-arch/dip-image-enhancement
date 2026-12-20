@@ -8,6 +8,7 @@ The project brief states: *"AI-assisted work must be disclosed."* This file is t
 - drafting the Python source code (the `dip/` package, the experiment scripts, the CLI and the GUI);
 - drafting the technical report text, this documentation and the defence-preparation notes;
 - suggesting the experimental design (metrics, parameter ranges, split strategy).
+- reviewing the repository against the brief and fixing reproducibility issues (Claude Code).
 
 **What was NOT done with AI:**
 - no pre-trained AI or deep-learning model is used anywhere in the image processing;
@@ -19,5 +20,3 @@ The project brief states: *"AI-assisted work must be disclosed."* This file is t
 results, and are responsible for them. They can reproduce, explain and modify
 every part independently, as the brief requires.
 
-> Students: edit this file to describe exactly how *you* used AI assistance and what
-> you changed, checked or rewrote yourselves. Keep it truthful: it is part of the assessment.
